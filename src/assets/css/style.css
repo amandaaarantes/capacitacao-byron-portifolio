@@ -1,0 +1,12 @@
+
+:root {
+    --clr-primary: #E89AAA; 
+    --clr-bg: #E5E5E5;
+    --clr-bg-dark: #191919;
+
+    font-family: "Poppins", Helvetica, sans-serif ;
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--clr-bg-dark);
+    
+}
