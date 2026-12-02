@@ -14,6 +14,10 @@
 }
 
 .btn {
+    display: flex;
+    align-items: center;
+    gap:0.5rem;
+
     background-color: var(--clr-primary);
     width: fit-content;
 
@@ -188,7 +192,6 @@ header nav a {
 
 .base-list {
     display: flex;
-    
     list-style: none;
 
     margin: 0;
@@ -202,6 +205,9 @@ header nav a {
 }
 
 .base-list > li {
+    display: flex;
+    align-items: center;
+    justify-content: center ;
     background-color: var(--clr-primary);
     padding: 1rem;
     font-size:18px;
@@ -213,6 +219,12 @@ header nav a {
 .conhecimentos-list {
     flex-wrap: wrap;
     gap: 20px;
+    
+}
+
+conhecimentos-list > li {
+    width: 64px;
+    height: 64px;
 }
 
 
@@ -239,8 +251,17 @@ header nav a {
 }
 
 #contato > ul > li {
+    display: flex;
+    align-items: center;
     font-size: 18px;
     font-weight: 500;
+    gap: 0.5rem;
+}
+
+icon-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 2rem;
 }
 
 #contato a {
