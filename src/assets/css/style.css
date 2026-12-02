@@ -42,11 +42,10 @@ section {
     padding: 2rem 1.5rem;
 }
 
-#section > h2 {
+section h2 {
     font-size: 24px;
     font-weight: 500;
     line-height: 150%;
-
     text-transform: uppercase;
 }
 
@@ -174,3 +173,45 @@ header nav a {
     line-height: 18px;
     font-weight: 500;
 }
+
+/* SERVIÇOS E CONHECIMENTOS*/
+
+#servicosEConhecimentos {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    background-color: var(--clr-dark);
+    color: var(--clr-light);
+
+}
+
+.base-list {
+    display: flex;
+    
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+.servicos-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+}
+
+.base-list > li {
+    background-color: var(--clr-primary);
+    padding: 1rem;
+    font-size:18px;
+    font-weight: 600;
+    border-radius: 3px;
+    color: var(--clr-dark);
+}
+
+.conhecimentos-list {
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
